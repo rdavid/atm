@@ -10,9 +10,9 @@
 :url-clang-tidy: https://github.com/rdavid/atm/actions/workflows/clang-tidy.yml
 :url-cv: http://cv.rabkin.co.il
 :url-hoc: https://hitsofcode.com/github/rdavid/atm/view?branch=master
-:url-license: https://github.com/rdavid/atm/blob/master/LICENSES/0BSD.txt
+:url-license: https://github.com/rdavid/atm/blob/HEAD/LICENSES/0BSD.txt
 :url-repo: https://github.com/rdavid/atm
-:url-src: {url-repo}/blob/master
+:url-src: {url-repo}/blob/HEAD
 
 = ATM
 
@@ -42,7 +42,7 @@ endif::[]
 
 == About
 
-An event-driven ATM (Automated Teller Machine) simulator in C++.
+An event-driven Automated Teller Machine (ATM) simulator in C++.
 It consists of three components that never block each other:
 
 * link:{url-src}/include/interface_handler.hpp[`interface_handler`] talks
@@ -56,7 +56,7 @@ The ATM logic keeps handling events instead of waiting for a reply.
 The state machine moves through these steps:
 
 . It waits for a card.
-. It reads a 4-digit PIN one digit at a time.
+. It reads a 4-digit Personal Identification Number (PIN) one digit at a time.
 . It asks the bank to verify the PIN.
 An incorrect PIN ejects the card and returns to the first step.
 . It waits for the user to withdraw 50, display the balance, or cancel.

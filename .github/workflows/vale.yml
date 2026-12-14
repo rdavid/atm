@@ -1,0 +1,45 @@
+# SPDX-FileCopyrightText: 2026 David Rabkin
+# SPDX-License-Identifier: 0BSD
+#
+# Lints the README prose with Vale. Pins the Vale CLI too, since the action tag
+# pins only the action and its version input defaults to "latest". A new Vale
+# release could otherwise change rules and break CI without a commit here.
+---
+name: vale
+'on':
+  pull_request:
+    paths: &paths
+      - .github/styles/**
+      - .github/workflows/vale.yml
+      - .vale.ini
+      - README.adoc
+  push:
+    branches: [master]
+    paths: *paths
+  workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: sh
+jobs:
+  vale:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update
+          sudo apt-get install \
+            --no-install-recommends \
+            --yes \
+            asciidoctor
+      - uses: vale-cli/vale-action@v3.0.0
+        with:
+          fail_on_error: true
+          version: 3.28.1

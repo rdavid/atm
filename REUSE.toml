@@ -3,6 +3,8 @@
 version = 1
 [[annotations]]
 path = [
+	".github/styles/**",
+	".vale.ini",
 	"cmake/CompilerWarnings.cmake",
 	".gitignore",
 	"README.adoc",
