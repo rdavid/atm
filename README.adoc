@@ -6,9 +6,9 @@
 :img-clang-tidy: https://img.shields.io/github/actions/workflow/status/rdavid/atm/clang-tidy.yml?branch=master&color=8cd0d3&label=clang-tidy&labelColor=555555&logo=codefactor&logoColor=dcdccc&style=flat
 :img-hoc: https://hitsofcode.com/github/rdavid/atm?branch=master&label=hits%20of%20code
 :img-license: https://img.shields.io/github/license/rdavid/atm?color=94bff3&labelColor=555555&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRleHQgeD0iMTIiIHk9IjIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkY2RjY2MiPiYjMTY5OzwvdGV4dD48L3N2Zz4%3D&style=flat
+:url-author: https://rdavid.github.io/
 :url-build: https://github.com/rdavid/atm/actions/workflows/build.yml
 :url-clang-tidy: https://github.com/rdavid/atm/actions/workflows/clang-tidy.yml
-:url-cv: http://cv.rabkin.co.il
 :url-hoc: https://hitsofcode.com/github/rdavid/atm/view?branch=master
 :url-license: https://github.com/rdavid/atm/blob/HEAD/LICENSES/0BSD.txt
 :url-repo: https://github.com/rdavid/atm
@@ -126,7 +126,7 @@ q
 
 == License
 
-`ATM` belongs to {url-cv}[David Rabkin] and uses a
+`ATM` belongs to {url-author}[David Rabkin] and uses a
 {url-license}[Zero-Clause BSD license].
 
 ifdef::pages-build[]
