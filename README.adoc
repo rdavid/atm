@@ -9,9 +9,10 @@
 :url-build: https://github.com/rdavid/atm/actions/workflows/build.yml
 :url-clang-tidy: https://github.com/rdavid/atm/actions/workflows/clang-tidy.yml
 :url-cv: http://cv.rabkin.co.il
-:url-hoc: https://hitsofcode.com/view/github/rdavid/atm?branch=master
+:url-hoc: https://hitsofcode.com/github/rdavid/atm/view?branch=master
 :url-license: https://github.com/rdavid/atm/blob/master/LICENSES/0BSD.txt
-:url-src: https://github.com/rdavid/atm/blob/master
+:url-repo: https://github.com/rdavid/atm
+:url-src: {url-repo}/blob/master
 
 = ATM
 
