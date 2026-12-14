@@ -1,5 +1,8 @@
 # SPDX-FileCopyrightText: 2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
+#
+# Builds the simulator on Linux and macOS, x86-64 and arm64, and runs a
+# scripted session that checks a wrong PIN, a withdrawal, and a cancel.
 ---
 name: build
 'on':

@@ -1,5 +1,8 @@
 # SPDX-FileCopyrightText: 2026 David Rabkin
 # SPDX-License-Identifier: 0BSD
+#
+# Runs clang-tidy against the compile commands that CMake exports. The
+# .clang-tidy file treats every warning as an error.
 ---
 name: clang-tidy
 'on':
